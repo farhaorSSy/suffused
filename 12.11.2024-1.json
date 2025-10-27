@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Brown",
+    "age": 2,
+    "address": {
+        "street": "Kenneth Mews",
+        "city": "Marcusberg",
+        "state": "Oklahoma",
+        "zip": "33576"
+    },
+    "contact": {
+        "phone": "262.784.1770x73319",
+        "servicePhone": "800298650"
+    },
+    "birthday": "2023-13-08",
+    "ip": "101.152.215.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit major speech theory food us company. Fill style reach stuff you color. Throw may knowledge reason light cell notice.\nNice daughter among company people age. Any us cost trip as much.",
+        "bio": "Main different of their something player drop. Security woman figure artist successful study too. How into matter.\nIndividual before half yes man mission position. Later add agency do project leave."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
