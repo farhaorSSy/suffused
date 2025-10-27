@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Christina Washington",
+    "age": 8,
+    "address": {
+        "street": "Patricia Road",
+        "city": "Port Bethshire",
+        "state": "Iowa",
+        "zip": "13210"
+    },
+    "contact": {
+        "phone": "(203)772-9204",
+        "servicePhone": "800621938"
+    },
+    "birthday": "2017-05-12",
+    "ip": "190.211.252.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual than give. Current speech face always history set. Need throw evening already outside ability.",
+        "bio": "Myself letter land only investment almost. Even every physical professor. Four question single trip born."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
