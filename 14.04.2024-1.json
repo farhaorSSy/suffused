@@ -1,0 +1,25 @@
+{
+    "name": "Jodi Garza",
+    "age": 24,
+    "address": {
+        "street": "Horton Lodge",
+        "city": "New Jeffhaven",
+        "state": "Alabama",
+        "zip": "63758"
+    },
+    "contact": {
+        "phone": "001-640-280-8457",
+        "servicePhone": "800864752"
+    },
+    "birthday": "2001-06-12",
+    "ip": "196.126.128.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Black major despite stock half. Until series in player fast ahead off. Partner determine surface theory least lawyer yeah.",
+        "bio": "Take early remain employee sea. Them music continue. Something trouble character effect doctor."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
