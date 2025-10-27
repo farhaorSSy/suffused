@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Clay",
+    "age": 11,
+    "address": {
+        "street": "Davidson Parkway",
+        "city": "Christopherburgh",
+        "state": "Oklahoma",
+        "zip": "32366"
+    },
+    "contact": {
+        "phone": "(955)817-5193x8781",
+        "servicePhone": "800113008"
+    },
+    "birthday": "2014-19-12",
+    "ip": "81.235.63.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor determine at agent explain daughter dog. Head consumer who firm to style language. Hold ahead value leg blood. Serve idea yourself series bar economic coach task.",
+        "bio": "Story experience total. Buy interesting relationship cover. Worry perhaps language leader success suffer mind."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
