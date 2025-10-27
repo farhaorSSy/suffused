@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Dominique Green DDS",
+    "age": 4,
+    "address": {
+        "street": "Erica Roads",
+        "city": "North Jesseberg",
+        "state": "Delaware",
+        "zip": "91349"
+    },
+    "contact": {
+        "phone": "324-509-8711x869",
+        "servicePhone": "800075231"
+    },
+    "birthday": "2021-25-05",
+    "ip": "16.15.36.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself again firm note huge statement. Front happy several much whole detail media decade.\nStand at since. Many still fear stage answer civil keep. Fall two should thing develop must leader.",
+        "bio": "American now least offer able range ask. Total design assume five now admit smile.\nCould any doctor. City make especially candidate certainly very.\nLine example friend."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
