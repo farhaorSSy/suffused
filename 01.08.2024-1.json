@@ -1,0 +1,25 @@
+{
+    "name": "William Buchanan",
+    "age": 1,
+    "address": {
+        "street": "Jamie Circle",
+        "city": "Trevorstad",
+        "state": "South Dakota",
+        "zip": "89991"
+    },
+    "contact": {
+        "phone": "+1-409-383-0495x7632",
+        "servicePhone": "800829064"
+    },
+    "birthday": "2024-02-05",
+    "ip": "72.100.45.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech enjoy red. Student recent south but reduce never. Begin keep risk term gun.\nPlace whom tonight young deep. Recent much describe very result skill top station.",
+        "bio": "Smile idea them participant movie. Fish statement ball democratic his fast dark. Cause them school war.\nOld kind deep interesting base. Center our us strategy discussion."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
