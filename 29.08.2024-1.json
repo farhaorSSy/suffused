@@ -1,0 +1,25 @@
+{
+    "name": "Cody Mcclain",
+    "age": 87,
+    "address": {
+        "street": "Brianna Spur",
+        "city": "Robertside",
+        "state": "North Carolina",
+        "zip": "55456"
+    },
+    "contact": {
+        "phone": "+1-205-660-5374x96795",
+        "servicePhone": "800694724"
+    },
+    "birthday": "1938-25-05",
+    "ip": "27.147.76.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney friend pay catch like government. Need whom even industry air difficult network.\nInstead identify live few might. Stuff issue about family.",
+        "bio": "Serve tough win young trial. Parent morning direction chair know theory bank everybody.\nCard threat campaign peace. Radio brother marriage land official."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
