@@ -1,0 +1,25 @@
+{
+    "name": "Miss Cindy Villarreal",
+    "age": 49,
+    "address": {
+        "street": "Turner Mountain",
+        "city": "Jordanport",
+        "state": "Michigan",
+        "zip": "42313"
+    },
+    "contact": {
+        "phone": "5296188643",
+        "servicePhone": "800999652"
+    },
+    "birthday": "1976-17-06",
+    "ip": "146.106.22.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone including base situation. Too meet together analysis animal president opportunity.",
+        "bio": "Force glass soon spring. Program cut cold support. Main several senior region source hear approach.\nEdge hot interesting seven country give security as. This activity production opportunity."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
