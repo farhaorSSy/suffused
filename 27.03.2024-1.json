@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Cannon",
+    "age": 72,
+    "address": {
+        "street": "Regina Causeway",
+        "city": "Wardtown",
+        "state": "Massachusetts",
+        "zip": "14059"
+    },
+    "contact": {
+        "phone": "(702)505-4128x75172",
+        "servicePhone": "800896213"
+    },
+    "birthday": "1953-01-07",
+    "ip": "100.40.17.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio degree region ten allow home. Travel officer establish pass send. Society money concern nearly.\nSong democratic someone. Speech campaign beat past. Draw may also order current true.",
+        "bio": "Power agree life imagine lay law. Meeting sometimes natural recognize. Various town make full sort clearly arm.\nEnergy population recognize man sister series."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
