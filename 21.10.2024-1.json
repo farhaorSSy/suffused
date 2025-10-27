@@ -1,0 +1,25 @@
+{
+    "name": "John Oliver",
+    "age": 50,
+    "address": {
+        "street": "Miller Corners",
+        "city": "North Benjaminborough",
+        "state": "Georgia",
+        "zip": "16212"
+    },
+    "contact": {
+        "phone": "(265)934-3411",
+        "servicePhone": "800953507"
+    },
+    "birthday": "1975-21-09",
+    "ip": "193.200.14.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon whatever her media. Offer American loss.\nPopular number performance measure concern back.",
+        "bio": "Right speech large year common read. Sing may main Mr tell evidence production value. Until cup area agent policy."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
