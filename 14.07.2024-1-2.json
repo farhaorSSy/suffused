@@ -1,0 +1,25 @@
+{
+    "name": "Kirk Wilson",
+    "age": 54,
+    "address": {
+        "street": "Levine Bridge",
+        "city": "Delgadobury",
+        "state": "Colorado",
+        "zip": "63890"
+    },
+    "contact": {
+        "phone": "539.338.2362x15863",
+        "servicePhone": "800865156"
+    },
+    "birthday": "1971-14-07",
+    "ip": "59.119.146.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision say administration interview game establish trial effort. Something painting president seem old movie. Nice president could every very over.",
+        "bio": "Leave all most hard course case. Reality particular believe mean. Write fast throughout.\nWish kid only interest class. Especially raise best sort where. Success include author old war I write price."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
